@@ -42,7 +42,7 @@ Once started, the API will be accessible at `http://localhost:8080/api/v1`.
 
 ### Documentation
 You can explore the full API, its schemas, and try out the endpoints here:
-👉 **[Swagger UI](http://localhost:8080/api/v1/swagger-ui/index.html)**
+ **http://localhost:8080/api/v1/swagger-ui/index.html**
 
 ### Local HTTP Client
 If you are using IntelliJ, there is an `api-requests` folder containing `.http` files. These are configured with global variables to allow you to run a "Create" request and automatically use the generated ID in subsequent "Get" or "Update" requests.
