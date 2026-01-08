@@ -1,0 +1,29 @@
+@baseUrl = http://localhost:8080/api/v1
+@contentType = application/json
+
+### 1. Create a task for a user
+POST {{baseUrl}}/tasks
+Content-Type: {{contentType}}
+
+{
+  "title": "Digicore Junior Developer Assignment",
+  "description": "I need this job",
+  "userId": "{{user_id}}"
+}
+
+> {%
+ client.global.set("task_id", response.body.id)
+ %}
+
+
+### 2. Get all tasks for a user
+GET {{baseUrl}}/tasks?userId={{user_id}}
+
+
+### 3. Update task status
+PUT {{baseUrl}}/tasks/{{task_id}}/status
+Content-Type: {{contentType}}
+
+{
+  "status": "COMPLETED"
+}
